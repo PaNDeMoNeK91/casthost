@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CastHost – Serwis hostingu</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #100d20;
+      color: white;
+    }
+    header {
+      padding: 25px 8%;
+      background: #19132e;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #39285d;
+    }
+    .logo { font-size: 27px; font-weight: bold; }
+    .logo span { color: #a879ff; }
+    nav a {
+      color: #ddd;
+      text-decoration: none;
+      margin-left: 22px;
+    }
+    .hero {
+      text-align: center;
+      padding: 110px 20px;
+      background: radial-gradient(ellipse at top, #39215f, #100d20 70%);
+    }
+    h1 { font-size: 55px; margin: 0 0 20px; }
+    h1 span { color: #a879ff; }
+    .hero p { color: #c5bbda; font-size: 18px; }
+    .services {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 40px 20px 90px;
+    }
+    .card {
+      background: #201936;
+      border: 1px solid #49336f;
+      border-radius: 15px;
+      padding: 30px;
+      width: 260px;
+      text-align: center;
+    }
+    .card h2 { color: #b58aff; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #999;
+      background: #19132e;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Cast<span>Host</span></div>
+    <nav>
+      <a href="#uslugi">Usługi</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Twoje serwery. <span>Twoje zasady.</span></h1>
+    <p>Nowoczesny hosting dla każdego.</p>
+  </section>
+
+  <section class="services" id="uslugi">
+    <div class="card">
+      <h2>Serwer Minecraft</h2>
+      <p>Twój własny serwer Minecraft.</p>
+    </div>
+    <div class="card">
+      <h2>Bot Discord</h2>
+      <p>Hosting botów Discord 24/7.</p>
+    </div>
+    <div class="card">
+      <h2>Strony WWW</h2>
+      <p>Hosting Twoich stron WWW.</p>
+    </div>
+  </section>
+
+  <footer id="kontakt">
+    © 2026 CastHost. Wszelkie prawa zastrzeżone.
+  </footer>
+</body>
+</html>
